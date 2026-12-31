@@ -1,35 +1,50 @@
-# Hi, I'm Jean Paul Bizimungu 
+# Hi there, I'm Jean Paul&#x20;
 
-**Software Developer**
+### IT Support | Software Development | Tech Enthusiast
 
-Based in Kigali, Rwanda
+Welcome to my GitHub profile! I'm passionate about technology, software development, IT support, and building digital solutions that solve real-world problems.
 
-I'm a developer who enjoys turning ideas into practical digital experiences. I learn by building, experimenting with modern web technologies, and improving projects through each iteration.
+🎓 **Student at the University of Kigali (UoK)**, continuously learning, improving my technical skills, and working on practical projects to grow as a technology professional.
 
-## About Me
+### 🚀 About Me
 
-- 💻 Interested in full-stack development and user-focused web applications
-- 🎓 Bachelor’s student in Information Technology at the University of Kigali
-- 🌱 Continuously learning and expanding my development skills
-- 🚀 Building projects to solve real-world problems
-- 🤝 Open to learning, collaboration, and meaningful software projects
+- 🎓 Student at the University of Kigali (UoK).
+- 💻 Interested in Software Development and IT Support.
+- 🌱 Continuously learning and exploring new technologies.
+- 🛠️ Building practical projects and solving technical challenges.
+- 🔍 Interested in system troubleshooting, web development, and digital solutions.
+- 🤝 Open to collaboration, learning opportunities, and meaningful projects.
+- 🎯 Working towards becoming a skilled and versatile IT professional.
 
-## Tech Stack
+### 🧰 Technologies & Tools
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+- **Languages:** HTML, CSS, JavaScript, SQL
+- **Version Control:** Git & GitHub
+- **Development Tools:** VS Code
+- **Backend & Database:** Supabase
+- **Other Tools:** Figma, Bolt.new
 
-## GitHub Stats
+### 📌 Projects & Experience
 
-![Jean Paul's GitHub stats](https://github-readme-stats.vercel.app/api?username=Jpaulb12&show_icons=true&theme=tokyonight&hide_border=true)
+Here are some areas I'm actively working on:
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jpaulb12&layout=compact&theme=tokyonight&hide_border=true)
+- **Nihemart:** Working with an e-commerce platform and exploring its frontend, backend, and mobile application development.
+- **Spend Wise:** Developing an expense tracking application to help users manage their finances.
+- **Management Systems:** Building practical solutions for business operations, reporting, and data management.
 
-## Connect
+### 📊 GitHub Statistics
 
-- GitHub: [@Jpaulb12](https://github.com/Jpaulb12)
 
-![Profile views](https://komarev.com/ghpvc/?username=Jpaulb12&label=Profile%20views&color=blueviolet&style=flat-square)
+
+
+
+### 🤝 Let's Connect
+
+I'm always interested in connecting with developers, IT professionals, and people passionate about technology.
+
+- **GitHub:** [@Jpaulb12](https://github.com/Jpaulb12)
+- **LinkedIn:** [Jean Paul Bizimungu](https://www.linkedin.com/in/jean-paul-bizimungu)
+
+**"Learning, building, improving, and making technology work for people."**
+
+Thanks for visiting my profile! ⭐
