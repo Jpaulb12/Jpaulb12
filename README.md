@@ -9,6 +9,7 @@ I'm a developer who enjoys turning ideas into practical digital experiences. I l
 ## About Me
 
 - 💻 Interested in full-stack development and user-focused web applications
+- 🎓 Bachelor’s student in Information Technology at the University of Kigali
 - 🌱 Continuously learning and expanding my development skills
 - 🚀 Building projects to solve real-world problems
 - 🤝 Open to learning, collaboration, and meaningful software projects
