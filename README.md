@@ -24,9 +24,10 @@ I'm a developer who enjoys turning ideas into practical digital experiences. I l
 
 ## GitHub Stats
 
-![Jean Paul's GitHub stats](https://github-readme-stats.vercel.app/api?username=Jpaulb12&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jpaulb12&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Jpaulb12&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=false" alt="GitHub activity, contributions, and statistics" width="49%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jpaulb12&layout=compact&langs_count=6&theme=tokyonight&hide_border=false" alt="Most-used programming languages" width="49%">
+</p>
 
 ## Connect
 
