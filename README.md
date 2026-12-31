@@ -1,6 +1,6 @@
-# Hi, I'm Jean Paul Bizimungu 👋
+# Hi, I'm Jean Paul Bizimungu 
 
-**Software Developer & Builder**
+**Software Developer**
 
 Based in Kigali, Rwanda
 
@@ -13,15 +13,6 @@ I'm a developer who enjoys turning ideas into practical digital experiences. I l
 - 🌱 Continuously learning and expanding my development skills
 - 🚀 Building projects to solve real-world problems
 - 🤝 Open to learning, collaboration, and meaningful software projects
-
-## Featured Projects
-
-- [jp](https://github.com/Jpaulb12/jp) — HTML project
-- [Fewo](https://github.com/Jpaulb12/Fewo) — HTML project
-- [Website-cloning](https://github.com/Jpaulb12/Website-cloning) — Website cloning practice
-- [Landing](https://github.com/Jpaulb12/Landing) — Landing page project
-- [Mental-Modal](https://github.com/Jpaulb12/Mental-Modal) — JavaScript project
-- [Gate2-cloning](https://github.com/Jpaulb12/Gate2-cloning) — CSS project
 
 ## Tech Stack
 
